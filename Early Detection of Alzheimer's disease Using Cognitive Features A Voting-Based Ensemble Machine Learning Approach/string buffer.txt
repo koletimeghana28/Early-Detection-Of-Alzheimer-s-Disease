@@ -1,0 +1,6 @@
+static methods or variables can be called directly using class name bt where as instance varibles are called with the help of the objects
+--> we cannot use a non static variable in the static method
+
+
+CONSTRUCTOR : should have name same as the class name ,used to have the default values
+-->and we can write the sql data connection statements in the consturctors.
